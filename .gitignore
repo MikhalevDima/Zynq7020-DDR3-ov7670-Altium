@@ -1,0 +1,17 @@
+# Временные папки и кэш Altium Designer
+History/
+__Previews/
+Project Logs for*/
+Project Outputs for*/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.pcbdoc_viewstate
+*.htm
+*.html
+!docs/ibom.html
+*.LOG
+*.REP
+*.DRR
+*.LDP
+~$*
