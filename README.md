@@ -6,7 +6,8 @@
 
 | **Вид сверху (Top 3D)** | **Вид снизу (Bottom 3D)** |
 | :---: | :---: |
-| <img width="500" alt="1_Top3D" src="https://github.com" /> | <img width="500" alt="2_Bottom3D" src="https://github.com" /> |
+| <img width="1065" height="888" alt="1_Top3D" src="https://github.com/user-attachments/assets/2fc902a3-eea8-4def-aa54-f3a6b263de7a" />
+| <img width="1065" height="888" alt="2_Bottom3D" src="https://github.com/user-attachments/assets/b990bd07-997b-4e87-b90c-7b3e694fc7c0" />
 
 ## 🛠 Ключевые характеристики и компоненты
 
